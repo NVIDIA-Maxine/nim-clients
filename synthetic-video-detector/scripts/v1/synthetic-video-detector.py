@@ -370,7 +370,7 @@ def main():
                 "\nThe server did not recognize this request. This is the v1 client "
                 "(API nvidia.maxine.syntheticvideodetector.v1); the target server appears "
                 "to be a v2 (nvidia.ai4m) deployment.\n"
-                "Use the v2 client for a v2 (self-hosted) server, or point --target at a "
+                "Use the v2.1 client for a V2.1 (self-hosted) NIM, or point --target at a "
                 "v1/NVCF Synthetic Video Detector deployment."
             )
         print("\nDetection failed!")
